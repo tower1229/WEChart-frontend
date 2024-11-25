@@ -1,0 +1,149 @@
+@import '@wedex/components/dist/es/index.css';
+
+/* reset */
+svg {
+  display: inline;
+}
+
+body {
+  @apply bg-color-body font-primary text-sm text-color2 leading-5 break-words;
+}
+
+::-webkit-scrollbar {
+  @apply h-1 w-1;
+
+  background: none;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-color-scrollbar rounded h-1 w-1;
+}
+
+::-webkit-scrollbar-track {
+  background: none;
+}
+
+/* thin scrollbar */
+.thin-scroll::-webkit-scrollbar {
+  height: 0;
+}
+
+/* hide scrollbar */
+.hide-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* hover scrollbar */
+.hover-scroll::-webkit-scrollbar {
+  height: 2px;
+}
+
+.hover-scroll::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 0;
+}
+
+.hover-scroll:hover::-webkit-scrollbar-thumb {
+  @apply bg-primary;
+}
+
+.n-config-provider {
+  @apply lg:flex lg:flex-col lg:h-[100vh];
+}
+
+/* home page */
+.homePage {
+  @apply flex-1 overflow-hidden;
+}
+
+.homePage .leftPanelStatic {
+  width: 284px;
+}
+
+.homePage .rightPanelStatic {
+  width: 344px;
+}
+
+.homePage .rightPanelStaticClose {
+  width: 44px;
+}
+
+.homePage .panelExpand {
+  width: calc(100vw - 328px);
+}
+
+/* custom */
+.selectTransparent .n-base-selection__border,
+.selectTransparent .n-base-selection__state-border {
+  display: none;
+}
+
+.selectTransparent .n-base-selection-label {
+  background-color: transparent;
+}
+
+@keyframes number-pulse {
+  0% {
+    width: 0;
+    opacity: 0.7;
+  }
+
+  60% {
+    width: 100%;
+    opacity: 0;
+  }
+
+  100% {
+    width: 100%;
+    opacity: 0;
+  }
+}
+
+/* numberPulse */
+.numberPulse {
+  animation: number-pulse 1s ease-out;
+}
+
+/* transparentTable */
+.transparentTable .n-data-table-th,
+.transparentTable .n-data-table-thead {
+  background-color: transparent;
+}
+
+/* specialTable */
+.specialTable.n-data-table .n-data-table-tr {
+  background-color: var(--n-merged-td-color-hover);
+}
+
+/* tinyTable */
+.tinyTable.n-data-table {
+  @apply border-color-border border-b-1 pb-2;
+}
+
+.tinyTable.n-data-table .n-data-table-td {
+  padding-top: 2px;
+  padding-bottom: 2px;
+}
+
+.tinyTable.n-data-table .n-data-table-th {
+  border-bottom: 0;
+}
+
+.tinyTable.n-data-table .n-data-table-td.n-data-table-td--last-row {
+  border-bottom: 0;
+}
+
+/* tableHiLightRow */
+.n-data-table .tableHiLightRow > .n-data-table-td {
+  background-color: var(--n-merged-td-color-hover);
+}
+
+/* fullscreenTradingView */
+.fullscreenTradingView {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100vw !important;
+  height: 100vh !important;
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@wedex/hooks",
+  "version": "0.0.1",
+  "description": "Comunion hooks",
+  "module": "dist/esm/index.js",
+  "types": "./dist",
+  "scripts": {
+    "build": "tsup --dts",
+    "dev": "tsup --dts --watch src"
+  },
+  "repository": "comunion-io/front-next.git",
+  "keywords": [
+    "vue",
+    "vue3",
+    "hooks"
+  ],
+  "license": "GPL-3.0-or-later",
+  "bugs": {
+    "url": "https://github.com/comunion-io/front-next/issues"
+  },
+  "homepage": "https://github.com/comunion-io/front-next#readme",
+  "dependencies": {
+    "vue": "^3.2.45"
+  },
+  "devDependencies": {
+    "tsup": "^4.12.0"
+  }
+}

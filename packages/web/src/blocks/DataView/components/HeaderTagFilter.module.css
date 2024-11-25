@@ -1,0 +1,11 @@
+.subNavItem {
+  @apply cursor-pointer mx-0.5 px-1 text-color3 inline-block select-none whitespace-nowrap;
+}
+
+.subNavItem:hover {
+  @apply text-color1;
+}
+
+.subNavItemCur {
+  @apply text-primary;
+}

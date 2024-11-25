@@ -1,0 +1,5 @@
+/** Pagination */
+.u-pagination {
+  white-space: nowrap;
+  user-select: none;
+}
